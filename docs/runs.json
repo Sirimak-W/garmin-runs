@@ -1566,5 +1566,33 @@
     "elevation_gain_m": 2.0,
     "calories": 558.0,
     "activity_name": "Chatuchak Running"
+  },
+  {
+    "date": "2026-12-10",
+    "distance_km": 5.23,
+    "duration_min": 74.36,
+    "pace_min_km": 14.215,
+    "avg_hr": 106.0,
+    "max_hr": 119.0,
+    "hr_z1_pct": null,
+    "hr_z2_pct": null,
+    "hr_z3_pct": null,
+    "hr_z4_pct": null,
+    "hr_z5_pct": null,
+    "avg_cadence": 100.0,
+    "max_cadence": 122.0,
+    "vo2max": null,
+    "aerobic_te": 1.5,
+    "anaerobic_te": 0.0,
+    "avg_power": 83.0,
+    "max_power": 125.0,
+    "avg_speed_kmh": 4.22,
+    "max_speed_kmh": 4.7,
+    "stride_length_cm": 71.2,
+    "ground_contact_ms": null,
+    "vertical_oscillation_cm": 5.7,
+    "elevation_gain_m": 9.0,
+    "calories": 306.0,
+    "activity_name": "Chatuchak Running"
   }
 ]
